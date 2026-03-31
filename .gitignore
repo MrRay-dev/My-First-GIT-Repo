@@ -1,0 +1,130 @@
+﻿######################################
+# Build results
+######################################
+bin/
+obj/
+out/
+publish/
+
+######################################
+# Visual Studio
+######################################
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+######################################
+# Rider
+######################################
+.idea/
+*.sln.iml
+
+######################################
+# VS Code
+######################################
+.vscode/
+
+######################################
+# Logs
+######################################
+*.log
+logs/
+
+######################################
+# OS files
+######################################
+.DS_Store
+Thumbs.db
+
+######################################
+# ASP.NET Core specific
+######################################
+wwwroot/lib/            # LibMan packages
+wwwroot/dist/           # Bundled/minified files (if generated)
+node_modules/           # If using npm/yarn
+
+######################################
+# Secrets / Config
+######################################
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# User secrets (if stored locally)
+secrets/
+
+######################################
+# Entity Framework
+######################################
+Migrations/            # Optional: include if you want version control
+
+######################################
+# Publish profiles
+######################################
+Properties/PublishProfiles/
+
+######################################
+# Azure
+######################################
+*.azurePubxml
+*.publishsettings
+
+######################################
+# Package managers
+######################################
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+######################################
+# Test Results
+######################################
+TestResults/
+*.trx
+
+######################################
+# Resharper
+######################################
+_ReSharper*/
+*.DotSettings.user
+
+######################################
+# Coverlet / Code coverage
+######################################
+coverage/
+*.coverage
+*.coveragexml
+
+######################################
+# Temporary files
+######################################
+*.tmp
+*.temp
+*.bak
+
+######################################
+# Docker
+######################################
+docker-compose.override.yml
+
+######################################
+# Environment variables
+######################################
+.env
+.env.*
+
+######################################
+# Static Web Assets (auto-generated)
+######################################
+obj/Debug/net*/
+obj/Release/net*/
+
+######################################
+# Blazor / SPA (if applicable)
+######################################
+dist/
+build/
